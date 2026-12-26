@@ -1,0 +1,469 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+>>
+endobj
+2 0 obj
+<<
+/Count 3
+/Kids [ 3 0 R 8 0 R 10 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+4 0 obj
+<<
+/Length 6424
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 506.7546 30 Tm (Page 1) Tj T* ET
+q
+1 0 0 1 60 741.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 18 Tf 22 TL 83.6118 0 Td (Introduction to Artificial Intelligence) Tj T* -83.6118 0 Td ET
+Q
+Q
+q
+1 0 0 1 60.1378 651.8898 cm
+q
+.858824 .905882 .960784 rg
+n 0 84 475 -21 re f*
+1 1 1 rg
+n 0 84 475 -21 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F2 10.5 Tf 15 TL (Name) Tj T* ET
+Q
+Q
+q
+1 0 0 1 116 66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (Ankush Chetankumar Rana) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 24 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F2 10.5 Tf 15 TL (Internship) Tj T* ET
+Q
+Q
+q
+1 0 0 1 116 24 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (AI Developer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F2 10.5 Tf 15 TL (Task) Tj T* ET
+Q
+Q
+q
+1 0 0 1 116 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (Day 1: Introduction to AI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F2 10.5 Tf 15 TL (Enrollment No.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 116 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (E24110339000910486) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.5 w
+n 0 84 m 475 84 l S
+n 0 0 m 475 0 l S
+n 0 0 m 0 84 l S
+n 475 0 m 475 84 l S
+n 0 63 m 475 63 l S
+n 0 42 m 475 42 l S
+n 0 21 m 475 21 l S
+n 110 0 m 110 84 l S
+Q
+Q
+Q
+q
+1 0 0 1 60 621.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (1. Objective) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 585.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 19.5 Tm /F1 10.5 Tf 15 TL (To understand AI, Machine Learning, Deep Learning and Generative AI, and to study five real-world) Tj T* (applications of AI.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 555.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (2. What is Artificial Intelligence?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 504.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 34.5 Tm /F1 10.5 Tf 15 TL (Artificial Intelligence is the field of computer science that builds systems able to do tasks which) Tj T* (normally need human intelligence, such as understanding language, recognising images, solving) Tj T* (problems and making decisions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 474.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (3. Short History) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60.1378 321.8898 cm
+q
+.858824 .905882 .960784 rg
+n 0 147 475 -21 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 129 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F2 10.5 Tf 15 TL (Year) Tj T* ET
+Q
+Q
+q
+1 0 0 1 76 129 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F2 10.5 Tf 15 TL (Milestone) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 108 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (1950) Tj T* ET
+Q
+Q
+q
+1 0 0 1 76 108 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (Alan Turing proposed a test for machine intelligence.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 87 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (1956) Tj T* ET
+Q
+Q
+q
+1 0 0 1 76 87 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (The term Artificial Intelligence was used at the Dartmouth workshop.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (1997) Tj T* ET
+Q
+Q
+q
+1 0 0 1 76 66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (IBM Deep Blue defeated world chess champion Garry Kasparov.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (2012) Tj T* ET
+Q
+Q
+q
+1 0 0 1 76 45 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (A deep neural network \(AlexNet\) greatly improved image recognition.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 24 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (2017) Tj T* ET
+Q
+Q
+q
+1 0 0 1 76 24 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (The Transformer architecture was introduced.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (2022) Tj T* ET
+Q
+Q
+q
+1 0 0 1 76 3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.5 Tm /F1 10.5 Tf 15 TL (ChatGPT made Generative AI popular with the public.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.5 w
+n 0 147 m 475 147 l S
+n 0 0 m 475 0 l S
+n 0 0 m 0 147 l S
+n 475 0 m 475 147 l S
+n 0 126 m 475 126 l S
+n 0 105 m 475 105 l S
+n 0 84 m 475 84 l S
+n 0 63 m 475 63 l S
+n 0 42 m 475 42 l S
+n 0 21 m 475 21 l S
+n 70 0 m 70 147 l S
+Q
+Q
+Q
+q
+1 0 0 1 60 291.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (4. Types of AI \(by capability\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 270.8898 cm
+q
+BT 1 0 0 1 0 4.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 0 4.5 Tm 9.5 0 Td 15 TL /F2 10.5 Tf 0 0 0 rg (Narrow AI:) Tj /F1 10.5 Tf ( does specific kinds of tasks. The AI in use today is generally placed here.) Tj T* -9.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 60 249.8898 cm
+q
+BT 1 0 0 1 0 4.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 0 4.5 Tm 9.5 0 Td 15 TL /F2 10.5 Tf 0 0 0 rg (General AI:) Tj /F1 10.5 Tf ( could learn and reason across any task like a human. It is a research goal.) Tj T* -9.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 60 228.8898 cm
+q
+BT 1 0 0 1 0 4.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 0 4.5 Tm 9.5 0 Td 15 TL /F2 10.5 Tf 0 0 0 rg (Super AI:) Tj /F1 10.5 Tf ( would be more capable than humans. It is hypothetical.) Tj T* -9.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 60 198.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (5. Machine Learning) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 162.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 19.5 Tm /F1 10.5 Tf 15 TL (Machine Learning is a part of AI in which a computer learns patterns from data instead of following) Tj T* (only hand-written rules.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 141.8898 cm
+q
+BT 1 0 0 1 0 4.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 0 4.5 Tm 9.5 0 Td 15 TL /F2 10.5 Tf 0 0 0 rg (Supervised learning:) Tj /F1 10.5 Tf ( learns from labelled data, for example spam or not spam.) Tj T* -9.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 60 120.8898 cm
+q
+BT 1 0 0 1 0 4.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 0 4.5 Tm 9.5 0 Td 15 TL /F2 10.5 Tf 0 0 0 rg (Unsupervised learning:) Tj /F1 10.5 Tf ( finds groups in unlabelled data, for example customer grouping.) Tj T* -9.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 60 99.8898 cm
+q
+BT 1 0 0 1 0 4.5 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 0 4.5 Tm 9.5 0 Td 15 TL /F2 10.5 Tf 0 0 0 rg (Reinforcement learning:) Tj /F1 10.5 Tf ( learns by rewards and penalties, for example game playing.) Tj T* -9.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 60 78.8898 cm
+q
+BT 1 0 0 1 0 4.5 Tm 15 TL /F2 10.5 Tf 0 0 0 rg (Basic steps:) Tj /F1 10.5 Tf ( collect data, clean data, train the model, test it, then use and monitor it.) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+5 0 obj
+<<
+/F1 6 0 R
+/F2 7 0 R
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/Contents 9 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+9 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1876
+>>
+stream
+Gb!Sm9lo&I&A@sBlnQc'$pQ''BKL3sN]g*G9ll%[84!^t$inH#^[EdGa\lqQ0%*+bj0=GDOSaP5/G<Km6&7afqcd#"QZICu*C1CWHjNXgUbKQ7p[b`J5',j?a</Z(mi`&d_)+e4OG#<ki72JKiXl+ooC"A_:%/'@gV#WS@@CdoT$ME[`K&;fkgcBA&5r)jp,^353*6F^C(e<Dc5X:P9\6"F*?]aGT4=+)FqQ*i"^)'EdEF?NPrYcf*"W;k1e_+M9=VY9]4Mg^_[Y,.eP+u?4t(hti'H!Q<34r.A6Z32!1th7?!POT?W9RXH*\Ih/(8HDXF\nJ=T4Y8j'&R!R?UotbtE]G1icbTb?S\RWi!0\Zpm2t*K2^-R@\$MH+p0WI,Hm6b_cjbMbg)rEIJNH8I,&T_LY$pAf\Jo37ZaRg4F$q,1A?t;[BHVL$C*9GlTd`V]/[?>2"Y=BU!+)[%mjo0)OL[=j(r)@&[/V;p6`Af%/27'2ei%2&@/C%.\5-?o9Jp4D7`uhLJH_O@Es-E.CS^fLI?r<imq;h."WeHX;`8;)UM\hXbNI#B5BdJSAOl4TZ3`aY\c0T,unnH'[W5$Ge9h#!OEn1f"FgVU**fdV/pKE<M`Jo(CDG\j^]cM>JOV!"\YbkZi9M+oZa3bdjk\V\)@[\)U[>C(M\(KAMg1hu!;c=Ofr+]DsXR]ZB].a;>4FU;PUM-]BN(`JQut_:NKJ<3'H4`P\`YMjg,4RX@u9f%_*UZs%0%]Z_$[1I(oK2kspZ]%n_8G>QX84N`[;b[&-541Dl,@P!lIA(D%GA_E97njU(-e9C=Yhp89APVHOTCK>C:RgQR'`<jg&5D5@L5bcI9i/2OqmB)"O2p.C5%]*0g/^,&?-t,7@niQi"57=bNRS>"$q>'[cG/;'[2cMCk:eSZrZ\H.F4L0VFmrZ6=^Vm5&)6pHQ9p4@fNL_Y\HQ+kd2G?o;%3(jt4;/&b+&S32ZdNo-rUMc]VciXBb)pqg<Q&]`:b$Wl%OL/lFqfQ0.MQBd6CEGBjB)PYkZkJ]g.jHPB7"X's*RL=V"*\p4Kg2G!F4(r^2bRH^F>.'k+ZRc-lBqUE$XmO7\%a&J]c%\r[K-b`htb_Y7KbO*7QqlDh*o6TjL4#-^;LL4oL(+>iL38MW*"c>t6Qs1J`2a7pLAP/sm]G1le.]p'd.G>W)dY<EOs\H7:O?N*+V*GaH9dAiQGkX*BKE,kjC8e,@2]hXThll"ao#4obej++4!8$$kS:EQRMCdG0YUqYG[(PQPg5g>*dcC:pr.V^5(lk)4IOC2U$@&iM(a6XM9n)h^u4)TCt+FK#&qI+G[FO>l69\J0b82!kYE)&fntmAUQXMgWQ'Gfd@f)S7qe9;@UTqkKIUj7e['.]KFm?(O$oM99Ak3M@I/)n]i5N+G^e^MJa4-_2380VC#.&U$62Wp^e]1F"T0nI-krL?n6A0+%YX!`eDi8"H=$%qFHo?(rt\M:sF\NT^^:22VQ(/oc+++"\(RJkF?/5S3*O4:GYXVtI7X7Ek>9lGM1E]srRT81u$3)'sY.R67LjfrR,A@qS.ldb1k0ZXqVBL5cc[)>,I73lFdjh'hNuZTb-.j4Lj+L8t:jjT]oEV)l*H=)0-/Y?)sXnt#K3UAR5^iH^sJi+1h(nTOpFY5F24X]:W:9krN]NO!ZFh9h)S@_JOGDkk:+'jK&%%&<UL90R,k?k2?i"m-o/..63d_+Bj]"hYPnOKNXi<(pTF7AHuO9PEM:ZuY4ioe1\tCm^<#+n=3^6ZbD]FD6?@8Dg@$]It(rIYL=#VHAf.#!EL\]=+Em1Yrd*'saOoKeT:DSS%!lVCE)5eY5-fbe9+$rnS_DPnc".rl=,R312fAH6*k4i9YB@GAt(~>
+endstream
+endobj
+10 0 obj
+<<
+/Contents 11 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 382
+>>
+stream
+GasJLc#1BP&;9L7`>iTGN"$(=8,>T,7&<rT$^bH,DN0k6%Z%TtPCa.T<%Ii"4.:)3"aDTGs2?%(O;KVS`!!At86>r(`j6YTot6VObC4#B:.Y2>c-p3X.>Q\gpnkKQkoJgijF-4i)I0@"Nd6en/Bb@*N=F`'h"Edi,O'6gb=S5!a7dlR&.FW-/PPJQD6NNfA)/nbr\$Y"/H*D@DQgDPV*/LsK(`$\OXa.?PRFE?PY.DYN37tF'fnkNWG2l/NDEb#&U&h*<u!a$"^sdW87\u-NUXM#iJFMLRZt/4DP:llfjOSAQCJ<Y5gdg8KAY4].:Ycd.,i6+[IniU:*Ua$fKk3V2T.CnoZ$-J.UoGVg0+!\98>!SejZ#*\J,8*7q7<-~>
+endstream
+endobj
+12 0 obj
+<<
+/Author (Ankush Chetankumar Rana)
+/CreationDate (D\07220261225054511\05300\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261225054511\05300\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (Introduction to AI)
+/Trapped /False
+>>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000155 00000 n 
+0000000354 00000 n 
+0000006830 00000 n 
+0000006871 00000 n 
+0000006978 00000 n 
+0000007090 00000 n 
+0000007289 00000 n 
+0000009257 00000 n 
+0000009458 00000 n 
+0000009932 00000 n 
+trailer
+<<
+/Size 13
+/Root 1 0 R
+/Info 12 0 R
+/ID [ <8b2ebe76fe6e6a559380595a2a56a7f9> <8b2ebe76fe6e6a559380595a2a56a7f9> ]
+>>
+startxref
+10264
+%%EOF
