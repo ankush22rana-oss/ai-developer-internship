@@ -1,0 +1,278 @@
+{
+  "name": "Student Helpdesk Knowledge Base",
+  "version": "1.0",
+  "note": "Sample data",
+  "total": 45,
+  "faqs": [
+    {
+      "id": 1,
+      "category": "fees",
+      "question": "What is the course fee?",
+      "answer": "The Python course fee is Rs 8,000 and the AI course fee is Rs 15,000."
+    },
+    {
+      "id": 2,
+      "category": "fees",
+      "question": "Can I pay fees in installments?",
+      "answer": "Yes, fees can be paid in 3 monthly installments."
+    },
+    {
+      "id": 3,
+      "category": "fees",
+      "question": "Is there any discount on fees?",
+      "answer": "A 10% discount applies if the full fee is paid at once."
+    },
+    {
+      "id": 4,
+      "category": "fees",
+      "question": "Which payment methods are accepted?",
+      "answer": "We accept UPI, debit card, bank transfer and cash."
+    },
+    {
+      "id": 5,
+      "category": "fees",
+      "question": "Is the fee refundable?",
+      "answer": "Fees are refundable within 7 days of the batch start."
+    },
+    {
+      "id": 6,
+      "category": "fees",
+      "question": "Do you offer a scholarship?",
+      "answer": "Scholarships up to 25% are given on the basis of an entrance test."
+    },
+    {
+      "id": 7,
+      "category": "fees",
+      "question": "Is there a late payment fine?",
+      "answer": "A late fine of Rs 200 applies after the due date."
+    },
+    {
+      "id": 8,
+      "category": "fees",
+      "question": "Will I get a fee receipt?",
+      "answer": "Yes, a receipt is issued for every payment."
+    },
+    {
+      "id": 9,
+      "category": "fees",
+      "question": "How much is the registration charge?",
+      "answer": "The one-time registration charge is Rs 500."
+    },
+    {
+      "id": 10,
+      "category": "courses",
+      "question": "Which courses are available?",
+      "answer": "We offer Python, AI and Machine Learning, Data Analytics and Web Development."
+    },
+    {
+      "id": 11,
+      "category": "courses",
+      "question": "What is the duration of the AI course?",
+      "answer": "The AI course runs for 6 months."
+    },
+    {
+      "id": 12,
+      "category": "courses",
+      "question": "What is taught in the Python course?",
+      "answer": "Basics, functions, file handling, OOP and small projects."
+    },
+    {
+      "id": 13,
+      "category": "courses",
+      "question": "Are online classes available?",
+      "answer": "Yes, both online and classroom batches are available."
+    },
+    {
+      "id": 14,
+      "category": "courses",
+      "question": "Is programming knowledge required for the AI course?",
+      "answer": "No, we start from Python basics."
+    },
+    {
+      "id": 15,
+      "category": "courses",
+      "question": "Do you provide study material?",
+      "answer": "Yes, notes and practice sets are provided."
+    },
+    {
+      "id": 16,
+      "category": "courses",
+      "question": "Will there be live projects?",
+      "answer": "Every student builds at least one project."
+    },
+    {
+      "id": 17,
+      "category": "courses",
+      "question": "Do you provide placement support?",
+      "answer": "We help with resumes, mock interviews and job referrals."
+    },
+    {
+      "id": 18,
+      "category": "courses",
+      "question": "Are recorded lectures provided?",
+      "answer": "Recordings are available for 3 months."
+    },
+    {
+      "id": 19,
+      "category": "admission",
+      "question": "How can I take admission?",
+      "answer": "Fill the admission form at the office or online and pay the registration charge."
+    },
+    {
+      "id": 20,
+      "category": "admission",
+      "question": "What documents are required for admission?",
+      "answer": "Photo ID, two passport photos and your last marksheet."
+    },
+    {
+      "id": 21,
+      "category": "admission",
+      "question": "What is the eligibility for admission?",
+      "answer": "Students who have passed class 10 can join."
+    },
+    {
+      "id": 22,
+      "category": "admission",
+      "question": "What is the last date for admission?",
+      "answer": "Admission stays open until seven days before each batch starts."
+    },
+    {
+      "id": 23,
+      "category": "admission",
+      "question": "Is there an entrance exam?",
+      "answer": "No entrance exam is needed, except for scholarships."
+    },
+    {
+      "id": 24,
+      "category": "admission",
+      "question": "Can I attend a demo class before joining?",
+      "answer": "Yes, two free demo classes are available."
+    },
+    {
+      "id": 25,
+      "category": "admission",
+      "question": "When does the new batch start?",
+      "answer": "New batches start on the 1st of every month."
+    },
+    {
+      "id": 26,
+      "category": "admission",
+      "question": "Can working professionals join?",
+      "answer": "Yes, weekend batches are available for working professionals."
+    },
+    {
+      "id": 27,
+      "category": "admission",
+      "question": "Can I change my batch after admission?",
+      "answer": "A batch can be changed once, if seats are free."
+    },
+    {
+      "id": 28,
+      "category": "timings",
+      "question": "What are the academy timings?",
+      "answer": "The academy is open from 9 AM to 7 PM, Monday to Saturday."
+    },
+    {
+      "id": 29,
+      "category": "timings",
+      "question": "What are the batch timings?",
+      "answer": "Batches run at 9 AM, 12 PM and 5 PM."
+    },
+    {
+      "id": 30,
+      "category": "timings",
+      "question": "Are weekend classes available?",
+      "answer": "Weekend classes run Saturday and Sunday, 10 AM to 1 PM."
+    },
+    {
+      "id": 31,
+      "category": "timings",
+      "question": "Is the academy open on Sunday?",
+      "answer": "The office is closed on Sunday; only weekend batches run."
+    },
+    {
+      "id": 32,
+      "category": "timings",
+      "question": "How long is each class?",
+      "answer": "Each class is 90 minutes."
+    },
+    {
+      "id": 33,
+      "category": "timings",
+      "question": "What are the office hours?",
+      "answer": "Office hours are 10 AM to 6 PM."
+    },
+    {
+      "id": 34,
+      "category": "timings",
+      "question": "Is there an evening batch?",
+      "answer": "Yes, the evening batch starts at 5 PM."
+    },
+    {
+      "id": 35,
+      "category": "timings",
+      "question": "When is the lab open for practice?",
+      "answer": "The computer lab is open from 2 PM to 5 PM."
+    },
+    {
+      "id": 36,
+      "category": "timings",
+      "question": "How many days a week are classes held?",
+      "answer": "Regular batches meet 5 days a week."
+    },
+    {
+      "id": 37,
+      "category": "certificates",
+      "question": "Will I get a certificate?",
+      "answer": "Yes, a certificate is given after completing the course and project."
+    },
+    {
+      "id": 38,
+      "category": "certificates",
+      "question": "When will I receive my certificate?",
+      "answer": "Within 15 days of course completion."
+    },
+    {
+      "id": 39,
+      "category": "certificates",
+      "question": "What is the minimum attendance for a certificate?",
+      "answer": "At least 75% attendance is required."
+    },
+    {
+      "id": 40,
+      "category": "certificates",
+      "question": "Is the certificate available online?",
+      "answer": "A digital PDF certificate is emailed to you."
+    },
+    {
+      "id": 41,
+      "category": "certificates",
+      "question": "How do I get a duplicate certificate?",
+      "answer": "Apply at the office and pay Rs 300."
+    },
+    {
+      "id": 42,
+      "category": "certificates",
+      "question": "Can the name on my certificate be corrected?",
+      "answer": "Submit your ID proof at the office for a correction."
+    },
+    {
+      "id": 43,
+      "category": "certificates",
+      "question": "Do you give an internship certificate?",
+      "answer": "An internship certificate is given after the internship project."
+    },
+    {
+      "id": 44,
+      "category": "certificates",
+      "question": "Is there a charge for the certificate?",
+      "answer": "The first certificate is free."
+    },
+    {
+      "id": 45,
+      "category": "certificates",
+      "question": "How can my certificate be verified?",
+      "answer": "Employers can verify it by emailing the certificate number."
+    }
+  ]
+}
