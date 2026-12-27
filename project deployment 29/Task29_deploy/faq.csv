@@ -1,0 +1,46 @@
+question,answer,category
+What is the course fee?,"The Python course fee is Rs 8,000 and the AI course fee is Rs 15,000.",fees
+Can I pay fees in installments?,"Yes, fees can be paid in 3 monthly installments.",fees
+Is there any discount on fees?,A 10% discount applies if the full fee is paid at once.,fees
+Which payment methods are accepted?,"We accept UPI, debit card, bank transfer and cash.",fees
+Is the fee refundable?,Fees are refundable within 7 days of the batch start.,fees
+Do you offer a scholarship?,Scholarships up to 25% are given on the basis of an entrance test.,fees
+Is there a late payment fine?,A late fine of Rs 200 applies after the due date.,fees
+Will I get a fee receipt?,"Yes, a receipt is issued for every payment.",fees
+How much is the registration charge?,The one-time registration charge is Rs 500.,fees
+Which courses are available?,"We offer Python, AI and Machine Learning, Data Analytics and Web Development.",courses
+What is the duration of the AI course?,The AI course runs for 6 months.,courses
+What is taught in the Python course?,"Basics, functions, file handling, OOP and small projects.",courses
+Are online classes available?,"Yes, both online and classroom batches are available.",courses
+Is programming knowledge required for the AI course?,"No, we start from Python basics.",courses
+Do you provide study material?,"Yes, notes and practice sets are provided.",courses
+Will there be live projects?,Every student builds at least one project.,courses
+Do you provide placement support?,"We help with resumes, mock interviews and job referrals.",courses
+Are recorded lectures provided?,Recordings are available for 3 months.,courses
+How can I take admission?,Fill the admission form at the office or online and pay the registration charge.,admission
+What documents are required for admission?,"Photo ID, two passport photos and your last marksheet.",admission
+What is the eligibility for admission?,Students who have passed class 10 can join.,admission
+What is the last date for admission?,Admission stays open until seven days before each batch starts.,admission
+Is there an entrance exam?,"No entrance exam is needed, except for scholarships.",admission
+Can I attend a demo class before joining?,"Yes, two free demo classes are available.",admission
+When does the new batch start?,New batches start on the 1st of every month.,admission
+Can working professionals join?,"Yes, weekend batches are available for working professionals.",admission
+Can I change my batch after admission?,"A batch can be changed once, if seats are free.",admission
+What are the academy timings?,"The academy is open from 9 AM to 7 PM, Monday to Saturday.",timings
+What are the batch timings?,"Batches run at 9 AM, 12 PM and 5 PM.",timings
+Are weekend classes available?,"Weekend classes run Saturday and Sunday, 10 AM to 1 PM.",timings
+Is the academy open on Sunday?,The office is closed on Sunday; only weekend batches run.,timings
+How long is each class?,Each class is 90 minutes.,timings
+What are the office hours?,Office hours are 10 AM to 6 PM.,timings
+Is there an evening batch?,"Yes, the evening batch starts at 5 PM.",timings
+When is the lab open for practice?,The computer lab is open from 2 PM to 5 PM.,timings
+How many days a week are classes held?,Regular batches meet 5 days a week.,timings
+Will I get a certificate?,"Yes, a certificate is given after completing the course and project.",certificates
+When will I receive my certificate?,Within 15 days of course completion.,certificates
+What is the minimum attendance for a certificate?,At least 75% attendance is required.,certificates
+Is the certificate available online?,A digital PDF certificate is emailed to you.,certificates
+How do I get a duplicate certificate?,Apply at the office and pay Rs 300.,certificates
+Can the name on my certificate be corrected?,Submit your ID proof at the office for a correction.,certificates
+Do you give an internship certificate?,An internship certificate is given after the internship project.,certificates
+Is there a charge for the certificate?,The first certificate is free.,certificates
+How can my certificate be verified?,Employers can verify it by emailing the certificate number.,certificates
